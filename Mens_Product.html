@@ -1,93 +1,31 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Products for Men's</title>
-    <!-- Tailwind CSS CDN load kar rahe hain --><script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Awesome Icons load kar rahe hain --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        'brand-blue': '#3b82f6',
-                        'background': '#fefefe',
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        .category-card {
-            transition: all 0.3s ease-in-out;
-        }
-        .category-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products for Men's</title>
+<style>
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;background:#fefefe;margin:0;padding:24px 16px;color:#111827}
+h1{text-align:center;font-size:40px;margin:0}.sub{text-align:center;color:#6b7280;font-size:18px}
+.grid{max-width:1000px;margin:28px auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px}
+.card{background:#fff;padding:24px 12px;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,.1);text-align:center;text-decoration:none;color:#374151;font-size:18px;font-weight:bold;border:2px solid transparent}
+.card:hover{border-color:#3b82f6;transform:translateY(-5px)}.icon{font-size:36px;color:#3b82f6;display:block;margin-bottom:10px}
+.back{text-align:center;margin-top:32px}.back a{display:inline-block;padding:12px 32px;background:#d1d5db;color:#1f2937;font-weight:bold;border-radius:999px;text-decoration:none}
+footer{text-align:center;color:#6b7280;margin-top:24px;font-size:14px}
+</style>
 </head>
-<body class="bg-background font-sans p-6 md:p-12">
-
-    <header class="text-center mb-12">
-        <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight">
-            Products for Men's
-        </h1>
-        <p class="mt-3 text-xl text-gray-500">Apni pasand ki category chuniye</p>
-    </header>
-
-    <section class="mb-16 max-w-6xl mx-auto">
-        <!-- Category Grid: Mobile par 2 columns, bade screen par 3 ya 6 columns --><div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
-
-            <!-- Category Card 1: Groom --><a href="https://kshamendermisrha.github.io/Products.github.io/grooming_link.html" class="category-card bg-white p-4 rounded-xl shadow-lg border-2 border-transparent hover:border-brand-blue flex flex-col items-center text-center">
-                <i class="fas fa-cut text-4xl text-brand-blue mb-3"></i>
-                <p class="text-lg font-semibold text-gray-700">Grooming</p>
-            </a>
-            
-            <!-- Category Card 2: Cloth --><a href="https://kshamendermisrha.github.io/Products.github.io/clothe_link.html" class="category-card bg-white p-4 rounded-xl shadow-lg border-2 border-transparent hover:border-brand-blue flex flex-col items-center text-center">
-                <i class="fas fa-male text-4xl text-brand-blue mb-3"></i>
-                <p class="text-lg font-semibold text-gray-700">Clothes</p>
-            </a>
-            
-            <!-- Category Card 3: Purse (Wallet) --><a href="https://kshamendermisrha.github.io/Products.github.io/wallet_link.html" class="category-card bg-white p-4 rounded-xl shadow-lg border-2 border-transparent hover:border-brand-blue flex flex-col items-center text-center">
-                <i class="fas fa-wallet text-4xl text-brand-blue mb-3"></i>
-                <p class="text-lg font-semibold text-gray-700">Wallet</p>
-            </a>
-            
-            <!-- Category Card 4: Shoes --><a href="https://kshamendermisrha.github.io/Products.github.io/shoes_link.html" class="category-card bg-white p-4 rounded-xl shadow-lg border-2 border-transparent hover:border-brand-blue flex flex-col items-center text-center">
-                <i class="fas fa-running text-4xl text-brand-blue mb-3"></i>
-                <p class="text-lg font-semibold text-gray-700">Shoes</p>
-            </a>
-            
-            <!-- Category Card 5: Men's Accessories (Icon added here!) --><a href="https://kshamendermisrha.github.io/Products.github.io/accessories_link.html" class="category-card bg-white p-4 rounded-xl shadow-lg border-2 border-transparent hover:border-brand-blue flex flex-col items-center text-center">
-                <i class="fas fa-watch text-4xl text-brand-blue mb-3"></i> <!-- Watch icon added --><p class="text-lg font-semibold text-gray-700">Men's accessories</p>
-            </a>
-
-            <!-- Category Card 6: Tools --><a href="https://kshamendermisrha.github.io/Products.github.io/tool_link.html" class="category-card bg-white p-4 rounded-xl shadow-lg border-2 border-transparent hover:border-brand-blue flex flex-col items-center text-center">
-                <i class="fas fa-wrench text-4xl text-brand-blue mb-3"></i>
-                <p class="text-lg font-semibold text-gray-700">Tools</p>
-            </a>
-
-        </div>
-    </section>
-
-    <!-- Go Back Button --><div class="text-center mt-12">
-        <a href="./index.html" class="inline-block px-8 py-3 bg-gray-300 text-gray-800 font-bold rounded-full hover:bg-gray-400 transition duration-300">
-            ← Main Page Par Wapas Jayein
-        </a>
-    </div>
-
+<body>
+<h1>Products for Men's</h1>
+<p class="sub">Apni pasand ki category chuniye</p>
+<div class="grid">
+<a class="card" href="grooming_link.html"><span class="icon">✂️</span>Grooming</a>
+<a class="card" href="clothe_link.html"><span class="icon">👕</span>Clothes</a>
+<a class="card" href="wallet_link.html"><span class="icon">👛</span>Wallet</a>
+<a class="card" href="shoes_link.html"><span class="icon">👟</span>Shoes</a>
+<a class="card" href="accessories_link.html"><span class="icon">⌚</span>Men's accessories</a>
+<a class="card" href="tool_link.html"><span class="icon">🔧</span>Tools</a>
+</div>
+<div class="back"><a href="./index.html">← Main Page Par Wapas Jayein</a></div>
+<footer>Kuch links se mujhe chhota commission milta hai, aapko koi extra paisa nahi dena padta. #ad</footer>
 </body>
 </html>
-
-
-
-
-
-
-

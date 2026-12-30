@@ -1,129 +1,31 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-    <meta name="cuelinks-verification" content="VERIFY-CL-5ILEPPYB">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product for you</title>
-    <!-- Tailwind CSS CDN load kar rahe hain -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Custom configuration for Inter font and theme -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        // Brand colors
-                        'brand-pink': '#ec4899', 
-                        'brand-blue': '#3b82f6',
-                        'background': '#f1f5f9', // Light gray background
-                    }
-                }
-            }
-        }
-    </script>
-    <!-- Custom Styles for smooth card interaction -->
-    <style>
-        /* Smooth transition effect for all cards */
-        .card-link {
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        /* Lift effect and shadow on hover for better user experience */
-        .card-link:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-        }
-    </style>
+<meta name="cuelinks-verification" content="VERIFY-CL-5ILEPPYB">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products For You</title>
+<style>
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;background:#f1f5f9;margin:0;padding:24px 16px;color:#111827}
+header{text-align:center;margin-bottom:28px}h1{font-size:40px;margin:0}p.sub{color:#4b5563;font-size:18px}
+.grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:#fff;border-radius:16px;box-shadow:0 10px 25px rgba(0,0,0,.1);overflow:hidden;text-decoration:none;color:inherit;border:4px solid #fff}
+.card:hover{transform:translateY(-5px)}.banner{height:150px;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:bold}
+.pink{background:#fecdd3;color:#ec4899}.blue{background:#bfdbfe;color:#3b82f6}.green{background:#bbf7d0;color:#16a34a}.navy{background:#1e3a5f;color:#facc15}
+.body{padding:20px;text-align:center}.body h2{margin:0 0 8px;font-size:28px}.body p{color:#6b7280}
+.btn{display:inline-block;padding:12px 32px;border-radius:999px;color:#fff;font-weight:bold}
+.btn-pink{background:#ec4899}.btn-blue{background:#3b82f6}.btn-green{background:#16a34a}.btn-navy{background:#facc15;color:#1e3a5f}
+footer{text-align:center;color:#6b7280;margin-top:36px;font-size:14px}
+</style>
 </head>
-<body class="bg-background font-sans min-h-screen p-6 md:p-12">
-
-    <!-- Header Section -->
-    <header class="text-center mb-12">
-        <!-- Main Heading as requested: Title -->
-        <h1 class="text-4xl md:text-5xl font-black text-gray-900 leading-tight">
-            Products For You
-        </h1>
-        <p class="mt-3 text-xl text-gray-600">Apne Products ka Vikalp Chuniye</p>
-    </header>
-
-    <!-- Main Content Area - Responsive Flex Container -->
-    <!-- 'md:flex-row' ensures that after medium screen size, items align horizontally (Female left, Men's right) -->
-    <main class="flex flex-col md:flex-row justify-center items-stretch space-y-8 md:space-y-0 md:space-x-10 max-w-5xl mx-auto">
-
-        <!-- 1. Left Side Card (Female) -->
-        <!-- Poora card clickable hai. Apni link yahan daalein (href attribute) -->
-        <a href="Female_index.html" id="female-link" 
-           class="card-link w-full rounded-2xl shadow-xl overflow-hidden bg-white flex flex-col hover:border-brand-pink border-4 border-white transition-all duration-300 ease-in-out">
-            
-            <!-- Image Box -->
-            <div class="w-full h-72 overflow-hidden">
-                <!-- Placeholder Image - Female Theme -->
-                <!--  -->
-                <img 
-                    src="https://placehold.co/500x400/fecdd3/ec4899?text=Female+Collection" 
-                    alt="Female Product Image" 
-                    class="object-cover w-full h-full transform transition duration-500 hover:scale-110"
-                    onerror="this.onerror=null;this.src='https://placehold.co/500x400/fecdd3/ec4899?text=Image+Missing';"
-                >
-            </div>
-            
-            <!-- Content Below Image -->
-            <div class="p-6 text-center flex-grow flex flex-col justify-center">
-                <p class="text-3xl font-extrabold text-gray-800 tracking-wide mb-2">
-                    Female
-                </p>
-                <p class="text-sm text-gray-500 mb-4">
-                    Sundar aur naye fashion ke products yahan dekhein.
-                </p>
-                <div class="mt-auto inline-block mx-auto px-8 py-3 bg-brand-pink text-white font-bold rounded-full shadow-lg shadow-pink-300/50 hover:bg-pink-600 transition duration-300">
-                    Explore
-                </div>
-            </div>
-        </a>
-        
-        <!-- 2. Right Side Card (Men's) -->
-        <!-- Poora card clickable hai. Apni link yahan daalein (href attribute) -->
-        <a href="Mens_Product.html" id="men-link" 
-           class="card-link w-full rounded-2xl shadow-xl overflow-hidden bg-white flex flex-col hover:border-brand-blue border-4 border-white transition-all duration-300 ease-in-out">
-
-            <!-- Image Box -->
-            <div class="w-full h-72 overflow-hidden">
-                <!-- Placeholder Image - Men's Theme -->
-                <!-- Apni image URL yahan 'src' attribute mein badal dein -->
-                <img 
-                    src="https://placehold.co/500x400/bfdbfe/3b82f6?text=Men's+Collection" 
-                    alt="Men's Product Image" 
-                    class="object-cover w-full h-full transform transition duration-500 hover:scale-110"
-                    onerror="this.onerror=null;this.src='https://placehold.co/500x400/bfdbfe/3b82f6?text=Image+Missing';"
-                >
-            </div>
-            
-            <!-- Content Below Image -->
-            <div class="p-6 text-center flex-grow flex flex-col justify-center">
-                <p class="text-3xl font-extrabold text-gray-800 tracking-wide mb-2">
-                    Men's
-                </p>
-                <p class="text-sm text-gray-500 mb-4">
-                    Latest style aur quality products yahan khojein.
-                </p>
-                <div class="mt-auto inline-block mx-auto px-8 py-3 bg-brand-blue text-white font-bold rounded-full shadow-lg shadow-blue-300/50 hover:bg-blue-600 transition duration-300">
-                    Explore
-                </div>
-            </div>
-        </a>
-
-    </main>
-
+<body>
+<header><h1>Products For You</h1><p class="sub">Apne Products ka Vikalp Chuniye</p></header>
+<main class="grid">
+<a class="card" href="Female_index.html"><div class="banner pink">Female Collection</div><div class="body"><h2>Female</h2><p>Sundar aur naye fashion ke products yahan dekhein.</p><span class="btn btn-pink">Explore</span></div></a>
+<a class="card" href="Mens_Product.html"><div class="banner blue">Men's Collection</div><div class="body"><h2>Men's</h2><p>Latest style aur quality products yahan khojein.</p><span class="btn btn-blue">Explore</span></div></a>
+<a class="card" href="kitchen_link.html"><div class="banner green">Kitchen</div><div class="body"><h2>Kitchen</h2><p>Ghar aur kitchen ke kaam ke product yahan dekhein.</p><span class="btn btn-green">Explore</span></div></a>
+<a class="card" href="office_link.html"><div class="banner navy">Office / IT Tools</div><div class="body"><h2>Office / IT Tools</h2><p>IT Asset Manager aur Ticket Tracker Excel sheet.</p><span class="btn btn-navy">Explore</span></div></a>
+</main>
+<footer>Kuch links se mujhe chhota commission milta hai, aapko koi extra paisa nahi dena padta. #ad</footer>
 </body>
 </html>
-
-
-
-
-
-
-
-
